@@ -1,0 +1,12 @@
+#include<stdio.h>
+#include<conio.h>
+main()
+{
+clrscr();
+printf(" Name    : pujitha\n");
+printf(" Roll.No : 26CP3CS293\n");
+printf(" Branch  : CSE\n");
+printf(" Section : E\n");
+printf(" Year    : 1st\n");
+printf(" College : Pragati University");
+}
