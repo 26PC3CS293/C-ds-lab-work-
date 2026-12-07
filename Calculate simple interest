@@ -1,0 +1,13 @@
+#include<stdio.h>
+#include<coino.h>
+main ()
+{
+int p,t,r;
+float si;
+clrscr();
+printf("enter p,t,r values");
+scanf("%d %d %d",&p,&t,&r);
+si=(p*t*r)/100
+printf("si val is:%f",si);
+getch();
+}
