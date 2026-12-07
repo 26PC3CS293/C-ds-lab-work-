@@ -1,0 +1,13 @@
+#include<stdio.h>
+#include<conio.h>
+main ()
+{
+clrscr();
+int number;
+printf ("enter 5 digit number");
+scanf("%d",& number);
+printf ("%d is last digit of given number", number %10, number);
+printf("%d is last two digits of given number", number %100, number);
+printf("%d is last three digits of given %d number, number %1000 number);
+getch();
+}
