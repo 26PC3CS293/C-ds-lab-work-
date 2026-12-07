@@ -1,0 +1,15 @@
+#include<stdio.h>
+#include<conio.h>
+main()
+{
+clrscr();
+printf("PRAGATI\n");
+printf("%d\n", 10);
+printf("%f\n", 9.90);
+printf("%d %d %c\n",10,16,'g');
+printf("number is : %d\n",21);
+printf("A+B*C-D\n");
+printf("%d\n",2+3+5);
+printf("PRAGATI\b\b\rUNIVERSITY");
+getch();
+}
